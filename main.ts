@@ -13,7 +13,7 @@ You need (1 serving):
 - 100g Greek yogurt
 - 80g frozen mixed veg
 - 1 slice of bread
-- 1 tsp oil, salt, pepper, a pinch of chilli flakes
+- 1 tsp oil, a pinch of salt, a pinch of pepper, a pinch of chilli flakes
 
 1. Heat the oil in a pan over medium-high heat. Tip in the frozen veg and fry for 2 minutes, stirring once.
 2. While it cooks, beat the eggs with the oats, a pinch of salt and pepper. Pop the bread in the toaster.
